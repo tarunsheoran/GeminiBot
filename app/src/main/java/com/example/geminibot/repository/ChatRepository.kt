@@ -21,7 +21,7 @@ class ChatRepository {
 
             val response = geminiApi.generateContent(
                 //Put your API key here
-                apiKey = "",
+                apiKey = "AIzaSyADHh3Sz_YWXhi_yC0r2rhK_zSQH5pZg0E",
                 request = request
             )
 
